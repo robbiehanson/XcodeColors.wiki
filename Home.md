@@ -149,3 +149,38 @@ From it's GitHub page:
 > 
 > In most cases it is an order of magnitude faster than NSLog.
 
+It's super easy to use XcodeColors with Lumberjack!
+
+And if color isn't available (e.g. XcodeColors isn't installed), then the framework just automatically does the right thing. So if you install XcodeColors on your machine, and enable colors in your team project, your teammates (without XcodeColors... yet) won't suffer, or even notice.
+
+Plus Lumberjack colors automatically work if you run your application from within a terminal! (E.g. Terminal.app, not Xcode) If your terminal supports color (xterm-color or xterm-256color) like the Terminal.app in Lion, then Lumberjack automatically maps your color customizations to the closest available color supported by the shell!
+
+```objective-c
+// Standard lumberjack initialization
+[DDLog addLogger:[DDTTYLogger sharedInstance]];
+
+// And then enable colors
+[[DDTTYLogger sharedInstance] setColorsEnabled:YES];
+
+// Check out default colors:
+// Error : Red
+// Warn  : Orange
+
+DDLogError(@"Paper jam");                              // Red
+DDLogWarn(@"Toner is low");                            // Orange
+DDLogInfo(@"Warming up printer (pre-customization)");  // Default (black)
+DDLogVerbose(@"Intializing protcol x26");              // Default (black)
+
+// Now let's do some customization:
+// Info  : Pink
+
+#if TARGET_OS_IPHONE
+UIColor *pink = [UIColor colorWithRed:(255/255.0) green:(58/255.0) blue:(159/255.0) alpha:1.0];
+#else
+NSColor *pink = [NSColor colorWithCalibratedRed:(255/255.0) green:(58/255.0) blue:(159/255.0) alpha:1.0];
+#endif
+
+[[DDTTYLogger sharedInstance] setForegroundColor:pink backgroundColor:nil forFlag:LOG_FLAG_INFO];
+
+DDLogInfo(@"Warming up printer (post-customization)"); // Pink !
+```
