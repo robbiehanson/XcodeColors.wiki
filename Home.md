@@ -8,7 +8,7 @@ This project is designed to enable colorizing debugger console output.
 1. Compile the XcodeColors target for Release (not Debug).
 
     When you do this, the Xcode plugin is automatically copied to the proper location.  
-    This is done via the install script, run by xcb-install.pl via an Xcode build phase.
+    This is done via the xcb-install.pl install script that is run as part of an Xcode build phase.
 
 2. Quit Xcode.
 
@@ -44,7 +44,7 @@ This project is designed to enable colorizing debugger console output.
     (gdb) quit
     ```
 
-    This step is required only once after Xcode start.
+    This step is required only once after Xcode starts.
 
 5. You're done!
 
