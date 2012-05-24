@@ -116,3 +116,36 @@ http://deepitpro.com/en/articles/XcodeColors/info/index.shtml
     #define XCODE_COLORS_RESET_BG  XCODE_COLORS_ESCAPE @"bg;" // Clear any background color
     #define XCODE_COLORS_RESET     XCODE_COLORS_ESCAPE @";"   // Clear any foreground or background color
     ```
+    
+    Then feel free to colorize your log statements however you see fit!  
+    Here's an example to get you started:
+    
+    ```objective-c
+    NSLog(XCODE_COLORS_ESCAPE @"fg0,0,255;" @"Blue text" XCODE_COLORS_RESET);
+    
+    NSLog(XCODE_COLORS_ESCAPE @"bg220,0,0;" @"Red background" XCODE_COLORS_RESET);
+    
+    NSLog(XCODE_COLORS_ESCAPE @"fg0,0,255;"
+          XCODE_COLORS_ESCAPE @"bg220,0,0;"
+          @"Blue text on red background"
+          XCODE_COLORS_RESET);
+    
+    NSLog(XCODE_COLORS_ESCAPE @"fg209,57,168;" @"You can supply your own RGB values!" XCODE_COLORS_RESET);
+    ```
+
+***
+
+### CocoaLumberjack
+
+The [CocoaLumberjack](https://github.com/robbiehanson/CocoaLumberjack) framework natively supports XcodeColors!  
+Lumberjack is a fast & simple, yet powerful & flexible logging framework for Mac and iOS.
+
+From it's GitHub page:
+
+> [Lumberjack] is similar in concept to other popular logging frameworks such as log4j,
+> yet is designed specifically for Objective-C, and takes advantage of features such as
+> multi-threading, grand central dispatch (if available), lockless atomic operations,
+> and the dynamic nature of the Objective-C runtime.
+> 
+> In most cases it is an order of magnitude faster than NSLog.
+
