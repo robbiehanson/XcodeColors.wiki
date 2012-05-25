@@ -37,7 +37,7 @@ There are 2 ways to accomplish this:
         Validate the plugin was copied to "~/Library/Application Support/Developer/Shared/Xcode/Plug-ins/XcodeColors.xcplugin"  
     - Quit Xcode (if it's running)
     - Launch Xcode.
-    - Now compile and run the TestXcodeColors target (debug or release, doesn't matter).
+    - Now compile and run the TestXcodeColors target (debug or release, doesn't matter).  
         This will test your installation, and you should see colors in your Xcode console.
 
 ### XcodeColors installation instructions for Xcode 3:
