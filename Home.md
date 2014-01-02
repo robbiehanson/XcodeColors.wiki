@@ -54,6 +54,9 @@ http://deepitpro.com/en/articles/XcodeColors/info/index.shtml
 -  Testing to see if XcodeColors is installed and enabled:
 
     ```objective-c
+    # Sorry I post the issue here:
+    # The following code is not work on iOS,
+    # After I remove the Xcode plug-in, the environment variable is still YES
     char *xcode_colors = getenv(XCODE_COLORS);
     if (xcode_colors && (strcmp(xcode_colors, "YES") == 0))
     {
