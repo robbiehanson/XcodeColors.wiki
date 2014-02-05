@@ -1,4 +1,10 @@
-Every once in a while, Apple upgrades Xcode and "breaks" XcodeColors. Fear not! This is an **easy fix**.
+Every once in a while, Apple upgrades Xcode and "breaks" XcodeColors. Here's how to fix it.
+
+FIRST: Check to see if you have the **latest version** of the XcodeColors project. Perhaps this has already been fixed. See the [commit logs](https://github.com/robbiehanson/XcodeColors/commits/master).
+
+If there's a commit that fixes the problem, then just grab the latest version of the code, and follow the **installation instructions** in the [Readme](https://github.com/robbiehanson/XcodeColors/blob/master/README.markdown) again.
+
+No luck on existing commits? Fear not! This is an **easy fix**.
 
 ***
 
