@@ -17,3 +17,13 @@ But it does NOT include support for **Xcode 5.1 Beta 5**! Gasp! Let's fix it.
 Just open your Finder, and navigate to the shiny new version of Xcode. Then right-click, and select "Show Package Contents"
 
 <a href="http://www.flickr.com/photos/100714763@N06/12331051424/" title="XcodeUpdates 2 by robbiehanson, on Flickr"><img src="http://farm4.staticflickr.com/3815/12331051424_b54d73720d_c.jpg" width="800" height="527" alt="XcodeUpdates 2"></a>
+
+Then navigate to Xcode's Info.plist file.
+
+<a href="http://www.flickr.com/photos/100714763@N06/12330610775/" title="XcodeUpdates 3 by robbiehanson, on Flickr"><img src="http://farm8.staticflickr.com/7343/12330610775_4e25a734b9_c.jpg" width="800" height="474" alt="XcodeUpdates 3"></a>
+
+Open the Info.plist file, and find the value for **DVTPlugInCompatibilityUUID**.
+
+<a href="http://www.flickr.com/photos/100714763@N06/12330610575/" title="XcodeUpdates 4 by robbiehanson, on Flickr"><img src="http://farm8.staticflickr.com/7410/12330610575_782bf99b18_c.jpg" width="800" height="753" alt="XcodeUpdates 4"></a>
+
+It will be some long UUID. In the picture above, this value is **640F884E-CE55-4B40-87C0-8869546CAB7A**.
