@@ -9,3 +9,11 @@ XcodeColors is a plugin for Xcode. And plugins have to specify which versions of
 Here's what it looks like:
 
 <a href="http://www.flickr.com/photos/100714763@N06/12330754703/" title="XcodeUpdates 1 by robbiehanson, on Flickr"><img src="http://farm4.staticflickr.com/3746/12330754703_d02a7f6885_c.jpg" width="800" height="534" alt="XcodeUpdates 1"></a>
+
+The screenshot above includes support for Xcode 4 & 5.0.X.
+
+But it does NOT include support for **Xcode 5.1 Beta 5**! Gasp! Let's fix it.
+
+Just open your Finder, and navigate to the shiny new version of Xcode. Then right-click, and select "Show Package Contents"
+
+<a href="http://www.flickr.com/photos/100714763@N06/12331051424/" title="XcodeUpdates 2 by robbiehanson, on Flickr"><img src="http://farm4.staticflickr.com/3815/12331051424_b54d73720d_c.jpg" width="800" height="527" alt="XcodeUpdates 2"></a>
