@@ -40,7 +40,8 @@ This is done via the build settings. You can validate the plugin was copied to:
 
   - ~/Library/Application Support/Developer/Shared/Xcode/Plug-ins/XcodeColors.xcplugin
 
-Now completely **Quit Xcode**.
+Now completely **Quit Xcode**.<br/>
+(You need to quit so Xcode can reload the new version of the plugin that was installed.)
 
 Re-Launch Xcode, and re-open the XcodeColors project.<br/>
 Now run the TestXcodeColors target.<br/>
