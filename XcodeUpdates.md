@@ -34,6 +34,9 @@ Open the Info.plist file, and find the value for **DVTPlugInCompatibilityUUID**.
 
 It will be some long UUID. In the picture above, this value is **640F884E-CE55-4B40-87C0-8869546CAB7A**. Copy whatever the UUID value is from the Info.plist file.
 
+>  An alternative way to get this UUID is via the Terminal, using a command similar to this:<br/>
+>    defaults read /Applications/Xcode.app/Contents/Info DVTPlugInCompatibilityUUID
+
 Now open the XcodeColors project, and paste this new UUID value into the Info.plist value as a **new array item** under **DVTPlugInCompatibilityUUIDs**.
 
 <a href="http://www.flickr.com/photos/100714763@N06/12330610855/" title="XcodeUpdates 5 by robbiehanson, on Flickr"><img src="http://farm8.staticflickr.com/7439/12330610855_7e7b4b9e35_c.jpg" width="800" height="534" alt="XcodeUpdates 5"></a>
