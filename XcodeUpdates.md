@@ -16,6 +16,18 @@ Here's what it looks like:
 
 <a href="http://www.flickr.com/photos/100714763@N06/12330754703/" title="XcodeUpdates 1 by robbiehanson, on Flickr"><img src="http://farm4.staticflickr.com/3746/12330754703_d02a7f6885_c.jpg" width="800" height="534" alt="XcodeUpdates 1"></a>
 
+***
+####The easy way
+
+The XcodeColors project comes with a script that will automatically add the Xcode UUID (for the version of Xcode you have installed) to the Info.plist. All you have to do is run it (via command line):
+
+```
+$ ./update_compat.sh 
+```
+
+***
+####The manual way
+
 The screenshot above includes support for Xcode 4 & 5.0.X.
 
 But it does NOT include support for **Xcode 5.1 Beta 5**! Gasp! Let's fix it.
